@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 280px;
+      padding: 20px;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .header h1 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ce93d8;
+      margin-bottom: 4px;
+    }
+
+    .header p {
+      font-size: 11px;
+      color: #888;
+    }
+
+    /* Toggle switch */
+    .toggle-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #252547;
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .toggle-label {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .status-text {
+      font-size: 11px;
+      color: #888;
+      margin-top: 2px;
+    }
+
+    .switch {
+      position: relative;
+      width: 48px;
+      height: 26px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: #3a3a6a;
+      transition: 0.3s;
+      border-radius: 26px;
+    }
+
+    .slider::before {
+      content: "";
+      position: absolute;
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #e0e0e0;
+      transition: 0.3s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: #5c6bc0;
+    }
+
+    input:checked + .slider::before {
+      transform: translateX(22px);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 10px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🌙 Mobile.bg Dark</h1>
+    <p>Dark theme for mobile.bg</p>
+  </div>
+
+  <div class="toggle-container">
+    <div>
+      <div class="toggle-label">Dark Mode</div>
+      <div class="status-text" id="statusText">Loading...</div>
+    </div>
+    <label class="switch">
+      <input type="checkbox" id="toggleDark" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="footer">v1.0.0</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

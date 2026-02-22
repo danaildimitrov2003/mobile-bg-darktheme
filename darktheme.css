@@ -1,0 +1,1677 @@
+/* ============================================================
+   Mobile.bg Dark Theme — Complete Overhaul
+   Targets the actual classes/IDs from mobile.bg's HTML & CSS
+   ============================================================ */
+
+/* ===== COLOR PALETTE =====
+   --bg-base:    #1a1a2e   (deepest background)
+   --bg-card:    #1e1e36   (cards / boxes)
+   --bg-alt:     #22223e   (alternating rows)
+   --bg-input:   #252547   (inputs / interactive)
+   --bg-header:  #16162b   (header / footer)
+   --bg-hover:   #2c2c52   (hover states)
+   --border:     #2e2e50   (borders)
+   --text:       #e0e0e0   (primary text)
+   --text-dim:   #a0a0c0   (secondary text)
+   --accent:     #5c6bc0   (primary accent)
+   --link:       #64b5f6   (links)
+   --price:      #66bb6a   (prices)
+   --title:      #ce93d8   (headings)
+   ======================== */
+
+/* ---------- 1. BASE / GLOBAL ---------- */
+html, body {
+  background-color: #1a1a2e !important;
+  color: #e0e0e0 !important;
+}
+
+body, td, th, div, span, p, li, dd, dt, label, legend, caption {
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 2. LINKS ---------- */
+a, a:visited, a:link {
+  color: #64b5f6 !important;
+}
+a:hover, a:active {
+  color: #90caf9 !important;
+}
+
+/* mobile.bg specific link classes */
+.mmm, a.mmm, a.mmm:visited,
+.mmmL, a.mmmL, a.mmmL:visited,
+.mmm1, a.mmm1, a.mmm1:visited,
+.mmm1L, a.mmm1L,
+.navLinks, a.navLinks,
+.navLinksB, a.navLinksB,
+.navLinksNew, .a.navLinksNew,
+.iconLinks, a.iconLinks,
+.forumLinks, a.forumLinks,
+.whiteLinks, a.whiteLinks,
+.linkSMS1, a.linkSMS1 {
+  color: #64b5f6 !important;
+}
+.mmm1, a.mmm1, .mmm1L, a.mmm1L,
+a.navLinks {
+  border-bottom-color: #3a3a6a !important;
+}
+
+/* ---------- 3. HEADER ---------- */
+.HEADER {
+  background-color: #16162b !important;
+}
+.HEADER .topGrid {
+  background-color: #16162b !important;
+}
+.HEADER .LOGO {
+  background-color: transparent !important;
+}
+.HEADER .loginX,
+.HEADER .loginX div,
+.HEADER .loginX span,
+.HEADER .loginX strong {
+  color: #e0e0e0 !important;
+}
+.HEADER .BUTTONS .addButton-lite {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.HEADER .BUTTONS .iAddButton {
+  background-color: #3949ab !important;
+  color: #fff !important;
+}
+
+/* ---------- 4. NAVIGATION MENU ---------- */
+.iMenu {
+  background-color: #1e1e36 !important;
+  border-bottom-color: #2e2e50 !important;
+}
+.iMenu a {
+  color: #b0b0d0 !important;
+}
+.iMenu a:hover, .iMenu a.selected {
+  color: #ffffff !important;
+}
+.iMenu .bottomLine {
+  background-color: #5c6bc0 !important;
+}
+
+/* ---------- 5. TOP LINKS BAR ---------- */
+.ad2023-top-links {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.ad2023-top-links .left,
+.ad2023-top-links .right,
+.ad2023-top-links span,
+.ad2023-top-links .a {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 6. MAIN LAYOUT ---------- */
+.ad2023 {
+  background-color: #1a1a2e !important;
+}
+.ad2023 .left {
+  background-color: #1a1a2e !important;
+}
+.ad2023 .right {
+  background-color: #1a1a2e !important;
+}
+
+/* ---------- 7. BORDERED CONTENT BOXES ---------- */
+.borderBox {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 8. CAR PARAMS (top info bar) ---------- */
+.carParams,
+.carParams .mainCarParams {
+  background-color: #1e1e36 !important;
+}
+.carParams .mainCarParams .item {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.carParams .mainCarParams .item .mpLabel {
+  color: #a0a0c0 !important;
+}
+.carParams .mainCarParams .item .mpInfo {
+  color: #e0e0e0 !important;
+  font-weight: bold;
+}
+.carParams .autodata24 {
+  border-top-color: #2e2e50 !important;
+}
+.carParams .autodata24 a {
+  color: #64b5f6 !important;
+}
+
+/* ---------- 9. TECH DATA TABLE ---------- */
+.techData {
+  background-color: #1e1e36 !important;
+}
+.techData .Title,
+.techData .Title h2,
+.techData span.Title {
+  color: #ce93d8 !important;
+}
+.techData .items {
+  background-color: #1e1e36 !important;
+}
+.techData .items .item {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.techData .items .item:nth-child(odd) {
+  background-color: #22223e !important;
+}
+.techData .items .item:nth-child(even) {
+  background-color: #1e1e36 !important;
+}
+.techData .items .item div:first-child {
+  color: #a0a0c0 !important;
+}
+.techData .items .item div:last-child {
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 10. MORE INFO ---------- */
+.moreInfo {
+  background-color: #1e1e36 !important;
+}
+.moreInfo .blockTitle,
+.moreInfo .blockTitle h2,
+.moreInfo span.blockTitle {
+  color: #ce93d8 !important;
+}
+.moreInfo .text {
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 11. STATISTICS ---------- */
+.statistiki {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.statistiki .text {
+  color: #a0a0c0 !important;
+}
+.statistiki .text strong {
+  color: #e0e0e0 !important;
+}
+.statistiki .banner a.SDI {
+  color: #64b5f6 !important;
+}
+
+/* ---------- 12. TABS (My note / My rating / Report) ---------- */
+.adTabsWraper,
+.galleryTabs.adTabs {
+  background-color: #252547 !important;
+  border-color: #2e2e50 !important;
+}
+.galleryTabs.adTabs a,
+.adTabsWraper a {
+  color: #b0b0d0 !important;
+  background-color: #252547 !important;
+  border-color: #2e2e50 !important;
+}
+.galleryTabs.adTabs a:hover,
+.adTabsWraper a:hover {
+  color: #e0e0e0 !important;
+  background-color: #2c2c52 !important;
+}
+.myNote {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.myNote .buttons {
+  background-color: #1e1e36 !important;
+}
+.myNote .buttons span {
+  color: #a0a0c0 !important;
+}
+.myNote .buttons div {
+  background-color: #3949ab !important;
+  color: #fff !important;
+}
+.myNote .noteTA {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.myNote .nrAgree,
+.myNote label {
+  color: #a0a0c0 !important;
+}
+.myNote cbxs label span {
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 13. DEALER / CONTACT ---------- */
+.dealer2023 {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.dealer2023 .blockTitle {
+  color: #ce93d8 !important;
+}
+.dealer2023 .phone {
+  color: #e0e0e0 !important;
+}
+.dealer2023 .infoBox {
+  background-color: #1e1e36 !important;
+}
+.dealer2023 .zapitvane {
+  background-color: #1e1e36 !important;
+}
+.dealer2023 .zapitvane .zForms label {
+  color: #a0a0c0 !important;
+}
+.dealer2023 .zapitvane .zForms input,
+.dealer2023 .zapitvane .zForms textarea {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+
+/* ---------- 14. SIDEBAR (right column) ---------- */
+.ad2023 > .right .borderBox,
+.ad2023 > .right > div {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+
+/* Price in sidebar */
+.price {
+  color: #66bb6a !important;
+}
+
+/* ---------- 15. SIMILAR/SUGGESTED LISTINGS ---------- */
+.lastViewAds {
+  background-color: #1a1a2e !important;
+}
+.lastViewAds .title {
+  color: #ce93d8 !important;
+}
+.lastViewAds .items .item {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.lastViewAds .items .item:hover {
+  background-color: #2c2c52 !important;
+}
+.lastViewAds .items .item .ime {
+  color: #e0e0e0 !important;
+}
+.lastViewAds .items .item .cena {
+  color: #66bb6a !important;
+}
+.lastViewAds .items .item .km {
+  color: #a0a0c0 !important;
+}
+.lastViewAds .items .item .grad {
+  color: #a0a0c0 !important;
+}
+.lastViewAds .items .item .grad span {
+  color: #a0a0c0 !important;
+}
+.lastViewAds .items .item .pic {
+  background-color: #22223e !important;
+}
+
+/* ---------- 16. BREADCRUMB ---------- */
+.trohiWrapper,
+.trohiWrapper trohi {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+trohi a, trohi adname {
+  color: #a0a0c0 !important;
+}
+trohi arrow {
+  border-color: #3a3a6a !important;
+}
+
+/* ---------- 17. SEO LINKS ---------- */
+.seolinksWrapper {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.seolinksWrapper a {
+  color: #64b5f6 !important;
+  background-color: #252547 !important;
+  border-color: #2e2e50 !important;
+}
+.seolinksWrapper a:hover {
+  background-color: #3949ab !important;
+}
+
+/* ---------- 18. FOOTER ---------- */
+.FOOTER {
+  background-color: #16162b !important;
+}
+.FOOTER .seoBox {
+  background-color: #16162b !important;
+}
+.FOOTER .seoBox .kategorii {
+  color: #a0a0c0 !important;
+}
+.FOOTER .seoBox .kategorii strong {
+  color: #e0e0e0 !important;
+}
+.FOOTER .seoBox .kategorii a {
+  color: #64b5f6 !important;
+}
+.FOOTER .seoBox .kategorii .active {
+  color: #ce93d8 !important;
+}
+.FOOTER .row2 {
+  background-color: #16162b !important;
+  border-color: #2e2e50 !important;
+}
+.FOOTER .row2 a {
+  color: #a0a0c0 !important;
+}
+.FOOTER .row3 {
+  background-color: #16162b !important;
+}
+.FOOTER .row3 a {
+  color: #a0a0c0 !important;
+}
+.FOOTER .row3 .copyright {
+  color: #555577 !important;
+}
+.hosting {
+  color: #a0a0c0 !important;
+  background-color: #16162b !important;
+}
+.hosting strong {
+  color: #a0a0c0 !important;
+}
+.follow-us {
+  background-color: #16162b !important;
+}
+.follow-us div {
+  color: #a0a0c0 !important;
+}
+.follow-us a {
+  background-color: #252547 !important;
+  border-color: #3a3a6a !important;
+}
+
+/* ---------- 19. GALLERY / CAROUSEL ---------- */
+.rezon-carousel-theme-wrapper {
+  background-color: #111122 !important;
+}
+.newAdImages {
+  background-color: #1a1a2e !important;
+}
+.newAdImages .smallHolder {
+  background-color: #16162b !important;
+}
+.newAdImages .smallPicturesGallery {
+  background-color: #16162b !important;
+  border-color: #2e2e50 !important;
+}
+.galleryInfoWrapper .galleryInfo {
+  background-color: rgba(22, 22, 43, 0.85) !important;
+}
+.galleryInfoWrapper .galleryInfo .title {
+  color: #e0e0e0 !important;
+}
+.galleryInfoWrapper .galleryInfo .params {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 20. FORMS & INPUTS ---------- */
+input, select, textarea {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: #5c6bc0 !important;
+  outline: none !important;
+}
+input[type="submit"], input[type="button"] {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+  border-color: #5c6bc0 !important;
+  cursor: pointer !important;
+}
+input[type="submit"]:hover, input[type="button"]:hover {
+  background-color: #5c6bc0 !important;
+}
+input[type="checkbox"], input[type="radio"] {
+  accent-color: #5c6bc0 !important;
+}
+button {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+  border-color: #5c6bc0 !important;
+}
+button:hover {
+  background-color: #5c6bc0 !important;
+}
+
+/* ---------- 21. TABLES (legacy pages) ---------- */
+table, tr, td, th, thead, tbody, tfoot {
+  background-color: #1e1e36 !important;
+  color: #e0e0e0 !important;
+  border-color: #2e2e50 !important;
+}
+th {
+  background-color: #252547 !important;
+  color: #b0b0d0 !important;
+}
+tr:nth-child(even) td {
+  background-color: #22223e !important;
+}
+tr:hover td {
+  background-color: #2c2c52 !important;
+}
+
+/* Override bgcolor attribute */
+td[bgcolor], tr[bgcolor], table[bgcolor],
+td[style], tr[style], table[style] {
+  background-color: #1e1e36 !important;
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 22. HEADINGS ---------- */
+h1, h2, h3, h4, h5, h6 {
+  color: #ce93d8 !important;
+}
+.Title, .blockTitle, span.Title, span.blockTitle {
+  color: #ce93d8 !important;
+}
+
+/* ---------- 23. PAGINATION ---------- */
+.pageNumbers, a.pageNumbers {
+  background-color: #252547 !important;
+  color: #64b5f6 !important;
+  border-color: #3a3a6a !important;
+}
+a.pageNumbers:hover {
+  background-color: #5c6bc0 !important;
+  color: #fff !important;
+}
+.pageNumbersSelect {
+  background-color: #5c6bc0 !important;
+  color: #fff !important;
+  border-color: #5c6bc0 !important;
+}
+.pageNumbersDisable {
+  background-color: #1e1e36 !important;
+  color: #555577 !important;
+  border-color: #2e2e50 !important;
+}
+.pageNumbersInfo {
+  background-color: #1e1e36 !important;
+  color: #a0a0c0 !important;
+  border-color: #3a3a6a !important;
+}
+
+/* ---------- 24. SEARCH FORM ---------- */
+.SearchForm, .searchrow, .searchRowMain {
+  background-color: #1e1e36 !important;
+}
+.pubNav {
+  background-color: #252547 !important;
+  border-color: #3a3a6a !important;
+  color: #e0e0e0 !important;
+}
+.pubNavDisable0 {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #555577 !important;
+}
+
+/* ---------- 25. LISTING RESULTS ---------- */
+.pubPrice, .price {
+  color: #66bb6a !important;
+}
+
+/* ---------- 26. PHOTO LINKS ---------- */
+.photoLink, a.photoLink,
+.photoLinkL, a.photoLinkL,
+.logoLink, a.logoLink,
+.logoLinkP, a.logoLinkP {
+  background-color: #22223e !important;
+  border-color: #2e2e50 !important;
+}
+
+/* ---------- 27. POPUP / MODAL ---------- */
+.logPopup {
+  background-color: rgba(0, 0, 0, 0.7) !important;
+}
+.newLogin {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.formsWrapper {
+  background-color: #1e1e36 !important;
+}
+.LB-white-content {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+  box-shadow: 0 0 20px #000000 !important;
+}
+
+/* ---------- 28. KolkoStruva (price checker) ---------- */
+.kolko-struva {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.kolko-struva lab,
+.kolko-struva label {
+  color: #e0e0e0 !important;
+}
+.kolko-struva note {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 29. RIGHT MENU (account pages) ---------- */
+.rightMenu .menu .items {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.rightMenu .menu .items a {
+  background-color: #1e1e36 !important;
+  color: #a0a0c0 !important;
+  border-color: #1e1e36 !important;
+  border-bottom-color: #2e2e50 !important;
+}
+.rightMenu .menu .items a:hover {
+  color: #e0e0e0 !important;
+  background-color: #22223e !important;
+}
+.rightMenu .menu .items a.active {
+  color: #e0e0e0 !important;
+  border-left-color: #5c6bc0 !important;
+}
+
+/* ---------- 30. MISC SPECIFIC OVERRIDES ---------- */
+
+/* Notification popups */
+#notification-popup .newLogin,
+#notification-popup-price .newLogin {
+  background-color: #1e1e36 !important;
+}
+
+/* Banner areas */
+.gBannerFixedL, .gBannerFixedR {
+  background-color: transparent !important;
+}
+
+/* Info line / small text */
+.infoline {
+  color: #e0e0e0 !important;
+}
+.small, .small1 {
+  color: #a0a0c0 !important;
+}
+
+/* Cookie banner */
+#cookie-script-widget {
+  background-color: #1e1e36 !important;
+}
+
+/* Promo labels */
+.pubTitles {
+  color: #e0e0e0 !important;
+}
+.pubTitlesBlue {
+  color: #5c6bc0 !important;
+}
+
+/* font tags (legacy) */
+font {
+  color: #e0e0e0 !important;
+}
+
+/* Kentavar banner */
+.kentavar {
+  opacity: 0.85 !important;
+}
+
+/* Ad containers - don't touch background of actual ad iframes */
+.width980px, .width660px {
+  background-color: transparent !important;
+}
+
+/* Oshte uslugi / services */
+.oshteUslugi {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.oshteUslugi .blockTitle {
+  background-color: #1e1e36 !important;
+  color: #ce93d8 !important;
+}
+
+/* "Add button" style */
+.addButton-lite {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+}
+.iAddButton {
+  background-color: #3949ab !important;
+  color: #fff !important;
+}
+
+/* ---------- 31. AGGRESSIVE INLINE STYLE OVERRIDE ---------- */
+/* Override common inline background-color and color on divs/spans/tds */
+div[style*="background-color"],
+div[style*="background:"],
+span[style*="background-color"],
+span[style*="background:"],
+td[style*="background-color"],
+td[style*="background:"],
+tr[style*="background-color"],
+tr[style*="background:"] {
+  background-color: #1e1e36 !important;
+}
+
+div[style*="color:"],
+span[style*="color:"],
+td[style*="color:"],
+strong[style*="color:"] {
+  color: #e0e0e0 !important;
+}
+
+/* Keep accent/brand colors for specific styled elements */
+strong[style*="color: #09f"],
+strong[style*="color:#09f"],
+span[style*="color: #09f"],
+span[style*="color:#09f"] {
+  color: #64b5f6 !important;
+}
+
+div[style*="border-bottom"] {
+  border-bottom-color: #2e2e50 !important;
+}
+
+/* ---------- 32. SEARCH RESULTS LIST ---------- */
+.hlRat498, .hlRat498, div[class*="hlRat"] {
+  background-color: #1e1e36 !important;
+}
+
+/* addButton in search */
+a.addButton, .addButton {
+  background-color: #3949ab !important;
+  color: #fff !important;
+}
+
+/* ---------- 33. ACCOUNT EDIT PAGE ---------- */
+.akPic {
+  background-color: #22223e !important;
+}
+a.akAddPic, a.akAddPicBig {
+  background-color: #22223e !important;
+}
+a.akAddPicBig:hover, a.akAddPic:hover {
+  background-color: #2c2c52 !important;
+}
+
+/* ---------- 34. MOBILE VERSION LINK ---------- */
+.mobiVersion a {
+  color: #64b5f6 !important;
+}
+
+/* ---------- 35. SCROLLBAR ---------- */
+::-webkit-scrollbar {
+  width: 10px;
+  background: #1a1a2e;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a3a6a;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5c6bc0;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+/* ---------- 36. SELECTION ---------- */
+::selection {
+  background: #5c6bc0 !important;
+  color: #ffffff !important;
+}
+
+/* ---------- 37. IMAGES ---------- */
+img {
+  opacity: 0.93 !important;
+}
+img:hover {
+  opacity: 1 !important;
+}
+/* Don't dim gallery images and thumbnails */
+.owl-carousel img,
+.smallPicturesGallery img,
+.rezon-carousel-theme-wrapper img {
+  opacity: 1 !important;
+}
+
+/* ---------- 38. WILDCARD CATCH-ALL ---------- */
+/* Catch any remaining white/light backgrounds */
+body *:not(img):not(svg):not(video):not(iframe):not(canvas) {
+  border-color: #2e2e50 !important;
+}
+
+/* Override remaining background whites */
+div, section, article, aside, nav, main, header, footer,
+form, fieldset, details, summary, figure, figcaption {
+  background-color: inherit;
+  color: inherit;
+}
+
+/* ---------- 39. SEARCH RESULTS PAGE ---------- */
+.ads2023 {
+  background-color: #1a1a2e !important;
+}
+.ads2023 .item {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.ads2023 .item:hover {
+  background-color: #22223e !important;
+}
+.ads2023 .item .photo .wrapper {
+  background-color: #16162b !important;
+}
+.ads2023 .item .photo .small {
+  background-color: #16162b !important;
+}
+.ads2023 .item .text {
+  background-color: #1e1e36 !important;
+}
+.ads2023 .item .text .zaglavie {
+  background-color: #1e1e36 !important;
+}
+.ads2023 .item .text .zaglavie .title {
+  color: #e0e0e0 !important;
+}
+.ads2023 .item .text .zaglavie .price {
+  color: #66bb6a !important;
+}
+.ads2023 .item .text .zaglavie .price div {
+  color: #66bb6a !important;
+}
+.ads2023 .item .text .zaglavie .price span {
+  color: #a0a0c0 !important;
+}
+.ads2023 .item .text .zaglavie .price.UP div {
+  color: #ef5350 !important;
+}
+.ads2023 .item .text .zaglavie .price.DOWN div {
+  color: #66bb6a !important;
+}
+.ads2023 .item .text new {
+  color: #ce93d8 !important;
+}
+.ads2023 .item .text new strong {
+  color: #ce93d8 !important;
+}
+.ads2023 .item .text .params {
+  color: #a0a0c0 !important;
+}
+.ads2023 .item .text .params span {
+  color: #a0a0c0 !important;
+  border-color: #2e2e50 !important;
+}
+.ads2023 .item .text .info {
+  color: #b0b0c8 !important;
+}
+.ads2023 .item .text .seller {
+  background-color: #22223e !important;
+  border-color: #2e2e50 !important;
+}
+.ads2023 .item .text .seller .sInfo .name,
+.ads2023 .item .text .seller .sInfo .name a {
+  color: #64b5f6 !important;
+}
+.ads2023 .item .text .seller .sInfo .location {
+  color: #a0a0c0 !important;
+}
+.ads2023 .item .links {
+  background-color: #22223e !important;
+  border-color: #2e2e50 !important;
+}
+.ads2023 .item .links a {
+  color: #64b5f6 !important;
+}
+.ads2023 .item .links a.photos {
+  color: #64b5f6 !important;
+}
+.ads2023 .item .links a.like {
+  color: #a0a0c0 !important;
+}
+.ads2023 .item .links a.markirai {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 40. SEARCH RESULTS INFO BOX ---------- */
+.resultsInfoBox {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.resultsInfoBox .rboxHeader {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.resultsInfoBox .rboxHeader div {
+  color: #a0a0c0 !important;
+}
+.resultsInfoBox .params {
+  color: #a0a0c0 !important;
+}
+.resultsInfoBox .params b {
+  color: #e0e0e0 !important;
+}
+.resultsInfoBox .currentPageLink {
+  color: #a0a0c0 !important;
+}
+.resultsInfoBox .currentPageLink input {
+  background-color: #252547 !important;
+  color: #64b5f6 !important;
+  border-color: #3a3a6a !important;
+}
+.listFav {
+  color: #64b5f6 !important;
+}
+
+/* ---------- 41. PAGINATION ---------- */
+.pagination-wrapper {
+  background-color: transparent !important;
+}
+.pagination-wrapper .pagination {
+  background-color: #1e1e36 !important;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3), 0 0 0 1px inset #2e2e50 !important;
+}
+.pagination-wrapper .pagination a,
+.pagination-wrapper .pagination div.a {
+  background-color: #252547 !important;
+  color: #64b5f6 !important;
+  border-color: #3a3a6a !important;
+}
+.pagination-wrapper .pagination a:hover,
+.pagination-wrapper .pagination div.a:hover {
+  background-color: #3949ab !important;
+  color: #fff !important;
+}
+.pagination-wrapper .pagination a:active,
+.pagination-wrapper .pagination div.a:active {
+  background-color: #3949ab !important;
+}
+.pagination-wrapper .pagination a.selected,
+.pagination-wrapper .pagination div.a.selected {
+  background: #5c6bc0 !important;
+  color: #fff !important;
+  box-shadow: 0 0 0 1px #5c6bc0 !important;
+}
+.pagination-wrapper .pagination a.gray,
+.pagination-wrapper .pagination div.a.gray {
+  background: #1e1e36 !important;
+  color: #555577 !important;
+}
+.pagination-wrapper .pagination a.prev.gray:hover,
+.pagination-wrapper .pagination div.a.prev.gray:hover {
+  background: transparent !important;
+}
+.pagination-wrapper .pagination a.next.gray:hover,
+.pagination-wrapper .pagination div.a.next.gray:hover {
+  background: transparent !important;
+}
+.pagination-wrapper .pagination div.dots {
+  background: #252547 !important;
+}
+.pagination-wrapper .pagination a.prev:before,
+.pagination-wrapper .pagination div.a.prev:before,
+.pagination-wrapper .pagination a.next:before,
+.pagination-wrapper .pagination div.a.next:before {
+  background: #3a3a6a !important;
+}
+.pagination-wrapper .pagination a.prev span,
+.pagination-wrapper .pagination div.a.prev span,
+.pagination-wrapper .pagination a.next span,
+.pagination-wrapper .pagination div.a.next span {
+  filter: invert(0.6) sepia(1) saturate(3) hue-rotate(190deg) !important;
+}
+
+/* ---------- 42. SIDEBAR FILTER ---------- */
+sidebar {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+sidebar .head {
+  background-color: #252547 !important;
+  border-color: #2e2e50 !important;
+}
+sidebar .head .title {
+  color: #e0e0e0 !important;
+}
+sidebar .obiava {
+  color: #a0a0c0 !important;
+}
+sidebar .forms {
+  background-color: #1e1e36 !important;
+}
+sidebar .forms label {
+  color: #a0a0c0 !important;
+}
+sidebar infobox {
+  background-color: #22223e !important;
+  border-color: #2e2e50 !important;
+}
+sidebar infobox .tipTitle {
+  color: #e0e0e0 !important;
+}
+sidebar infobox .text {
+  color: #a0a0c0 !important;
+}
+.sidebaroverlay {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+/* ---------- 43. SEARCH FORM PAGE ---------- */
+.searchForm2023 {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.searchForm2023 label, .searchForm2023 lab {
+  color: #a0a0c0 !important;
+}
+.searchForm2023 .Title {
+  color: #ce93d8 !important;
+}
+
+/* ---------- 43a. ADVANCED SEARCH FORM (searchForms) ---------- */
+.searchForms,
+.advancedSearchForms {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+
+/* item = custom HTML element wrapping each form field */
+.searchForms item,
+.advancedSearchForms item {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+
+/* title = custom HTML element used as labels */
+.searchForms title,
+.advancedSearchForms title {
+  color: #a0a0c0 !important;
+}
+.searchForms title.gray {
+  color: #666688 !important;
+}
+
+/* .pair wrapper for side-by-side inputs */
+.searchForms .pair,
+.advancedSearchForms .pair {
+  background-color: transparent !important;
+}
+
+/* Page title */
+.pageTitle {
+  color: #ce93d8 !important;
+}
+
+/* Search button */
+.SEARCH_btn, a.SEARCH_btn {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+  border-color: #5c6bc0 !important;
+}
+.SEARCH_btn:hover, a.SEARCH_btn:hover {
+  background-color: #5c6bc0 !important;
+}
+.SEARCH_btn ico {
+  filter: brightness(2) !important;
+}
+
+/* Checkbox row on search form */
+.srchFormCB {
+  background-color: transparent !important;
+}
+.srchFormCB label {
+  color: #e0e0e0 !important;
+}
+
+/* "Add more brands" link */
+.akAddPhone, a.akAddPhone {
+  color: #64b5f6 !important;
+}
+/* Delete brand X */
+.deleteTel, a.deleteTel {
+  color: #ff5252 !important;
+}
+
+/* ---------- 43b. CUSTOM DROPDOWN OVERLAYS (brand/model) ---------- */
+/* Container for custom dropdown popup */
+.akSearchMarki,
+.catMenu2,
+div[id^="akSearch"] {
+  background-color: #1e1e36 !important;
+  border: 1px solid #3a3a6a !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+  color: #e0e0e0 !important;
+}
+
+/* Scroll container inside dropdown */
+.akSearchMarki .scroll,
+.catMenu2 .scroll,
+div[id^="akSearch"] .scroll {
+  background-color: #1e1e36 !important;
+  scrollbar-color: #3a3a6a #1e1e36 !important;
+}
+
+/* Scrollbar for dropdown */
+.akSearchMarki .scroll::-webkit-scrollbar,
+div[id^="akSearch"] .scroll::-webkit-scrollbar {
+  width: 8px !important;
+}
+.akSearchMarki .scroll::-webkit-scrollbar-track,
+div[id^="akSearch"] .scroll::-webkit-scrollbar-track {
+  background: #1e1e36 !important;
+}
+.akSearchMarki .scroll::-webkit-scrollbar-thumb,
+div[id^="akSearch"] .scroll::-webkit-scrollbar-thumb {
+  background: #3a3a6a !important;
+  border-radius: 4px !important;
+}
+
+/* Individual dropdown items */
+.akSearchMarki .a,
+.akSearchMarki .scroll .a,
+.akSearchMarki div.a,
+.catMenu2 .a,
+.catMenu2 a,
+.catMenu2 div.a,
+div[id^="akSearch"] .a,
+div[id^="akSearch"] div.a {
+  background-color: #1e1e36 !important;
+  color: #e0e0e0 !important;
+  border-bottom: 1px solid #252547 !important;
+}
+.akSearchMarki .a:hover,
+.akSearchMarki .scroll .a:hover,
+.akSearchMarki div.a:hover,
+.catMenu2 .a:hover,
+.catMenu2 a:hover,
+.catMenu2 div.a:hover,
+div[id^="akSearch"] .a:hover,
+div[id^="akSearch"] div.a:hover {
+  background-color: #2c2c52 !important;
+  color: #ffffff !important;
+}
+
+/* Active/selected dropdown item */
+.akSearchMarki .a.active,
+.catMenu2 .a.active,
+.catMenu2 div.active,
+div[id^="akSearch"] .a.active {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+}
+
+/* Spans inside dropdown items (brand name + count) */
+.akSearchMarki .a span,
+.catMenu2 .a span,
+.catMenu2 a span,
+div[id^="akSearch"] .a span {
+  color: inherit !important;
+}
+/* Count numbers on the right side */
+.akSearchMarki .a span:last-child,
+div[id^="akSearch"] .a span:last-child {
+  color: #a0a0c0 !important;
+}
+
+/* Section headers inside dropdown (p tags: "Най-популярни", "A", "B", etc.) */
+.akSearchMarki p,
+.akSearchMarki .scroll p,
+div[id^="akSearch"] p,
+div[id^="akSearch"] .scroll p {
+  background-color: #252547 !important;
+  color: #ce93d8 !important;
+  border-bottom: 1px solid #2e2e50 !important;
+  font-weight: bold !important;
+}
+
+/* "No results" message */
+div[id$="Res"] {
+  color: #5c6bc0 !important;
+}
+
+/* OK button inside dropdown (model select) */
+.akSearchMarki .addButton,
+.akSearchMarki a.addButton,
+div[id^="akSearch"] .addButton {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+  border-color: #5c6bc0 !important;
+}
+.akSearchMarki .addButton:hover,
+div[id^="akSearch"] .addButton:hover {
+  background-color: #5c6bc0 !important;
+}
+
+/* ---------- 43c. BRAND/MODEL WRAPPER ---------- */
+.akMarkWrapper {
+  background-color: #1e1e36 !important;
+  color: #e0e0e0 !important;
+}
+.akMarkWrapper title {
+  color: #a0a0c0 !important;
+}
+
+/* Custom text input inside brand/model selector */
+.akCustomSelectInput,
+input.akCustomSelectInput {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.akCustomSelectInput::placeholder {
+  color: #666688 !important;
+}
+.akCustomSelectInput:focus {
+  border-color: #5c6bc0 !important;
+}
+
+/* Arrow icon and close btn */
+.akMarkWrapper ico.arrows {
+  filter: invert(0.7) !important;
+}
+.akMarkWrapper span.close {
+  filter: invert(0.7) !important;
+}
+
+/* ---------- 43d. CATEGORY SELECT DROPDOWN ---------- */
+.catSelect {
+  background-color: #1e1e36 !important;
+}
+.catSelect .boxWrapper {
+  background-color: #1e1e36 !important;
+}
+.catSelect title.CAT {
+  color: #a0a0c0 !important;
+}
+.catSelect .selectWrapper {
+  background-color: #252547 !important;
+}
+.catSelect select.CAT {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+
+/* Category popup items */
+.catMenu2 ico {
+  filter: brightness(0.8) invert(0.1) !important;
+}
+
+/* ---------- 43e. NATIVE SELECT STYLING ---------- */
+select {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23a0a0c0' d='M6 8L1 3h10z'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 8px center !important;
+  padding-right: 24px !important;
+}
+select:focus {
+  border-color: #5c6bc0 !important;
+  outline: none !important;
+}
+select option {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+}
+select option:checked,
+select option:hover {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+}
+
+/* ---------- 43f. FEATURE CHECKBOXES (Safety/Comfort/Other) ---------- */
+.searchForms .options,
+.advancedSearchForms .options {
+  background-color: #1e1e36 !important;
+}
+.searchForms .options title,
+.advancedSearchForms .options title {
+  color: #ce93d8 !important;
+  font-weight: bold !important;
+}
+label.option {
+  color: #e0e0e0 !important;
+  background-color: transparent !important;
+}
+label.option span {
+  color: #e0e0e0 !important;
+}
+label.option:hover {
+  color: #ffffff !important;
+}
+/* selected option checkboxes */
+label.option.active,
+label.option[style*="font-weight: bold"],
+label.option[style*="font-weight:bold"] {
+  color: #64b5f6 !important;
+}
+
+/* ---------- 43g. FUEL TYPE RADIO BUTTONS (Двигател) ---------- */
+.dvigatel-types {
+  background-color: #252547 !important;
+  border-color: #3a3a6a !important;
+  color: #e0e0e0 !important;
+}
+.dvigatel-types label {
+  color: #e0e0e0 !important;
+}
+item.quatro {
+  background-color: #1e1e36 !important;
+}
+item.quatro title {
+  color: #a0a0c0 !important;
+}
+.searchForms .engineSelect,
+.advancedSearchForms .engineSelect,
+.searchForms item label,
+.advancedSearchForms item label {
+  color: #e0e0e0 !important;
+}
+/* Price section */
+.priceForms {
+  background-color: transparent !important;
+}
+.priceForms div {
+  color: #e0e0e0 !important;
+}
+.dan-credit, label.dan-credit {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 43h. PRICE INPUT AREA ---------- */
+.searchForms input[type="text"],
+.advancedSearchForms input[type="text"] {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.searchForms input[type="text"]:focus,
+.advancedSearchForms input[type="text"]:focus {
+  border-color: #5c6bc0 !important;
+}
+
+/* ---------- 43i. PAGE 980 WRAPPER ---------- */
+.page980,
+.page980.akAdmin {
+  background-color: #1a1a2e !important;
+}
+
+/* ---------- 43j. TOGGLE CUBATURE / BATTERY SECTIONS ---------- */
+.toggle_cubature,
+.toggle_battery {
+  background-color: transparent !important;
+}
+.toggle_cubature title,
+.toggle_battery title {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 44. HOMEPAGE ELEMENTS ---------- */
+.hpageGrid {
+  background-color: #1a1a2e !important;
+}
+.hpageGrid .item {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.hpageGrid .item a {
+  color: #e0e0e0 !important;
+}
+.hpageGrid .item .ime {
+  color: #e0e0e0 !important;
+}
+.hpageGrid .item .cena {
+  color: #66bb6a !important;
+}
+.hpageGrid .item .km {
+  color: #a0a0c0 !important;
+}
+.hpageGrid .item .grad {
+  color: #a0a0c0 !important;
+}
+
+/* Homepage categories */
+.hpageCategories,
+.indexCat {
+  background-color: #1e1e36 !important;
+}
+.hpageCategories a,
+.indexCat a {
+  background-color: #22223e !important;
+  color: #e0e0e0 !important;
+  border-color: #2e2e50 !important;
+}
+.hpageCategories a:hover,
+.indexCat a:hover {
+  background-color: #2c2c52 !important;
+}
+
+/* Homepage news */
+.hpageNews,
+.faktiWrapper {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.hpageNews a,
+.faktiWrapper a {
+  color: #e0e0e0 !important;
+}
+
+/* Homepage brand list */
+.brandList {
+  background-color: #1e1e36 !important;
+}
+.brandList a {
+  background-color: #22223e !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.brandList a:hover {
+  background-color: #2c2c52 !important;
+}
+
+/* ---------- 45. CONTACTSBOX (right sidebar on detail) ---------- */
+.contactsBox {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.contactsBox .obTitle,
+.contactsBox .obTitle h1 {
+  color: #e0e0e0 !important;
+}
+.contactsBox .obTitle h1 span {
+  color: #a0a0c0 !important;
+}
+.contactsBox .obiava {
+  color: #666688 !important;
+}
+.contactsBox .carLocation {
+  color: #a0a0c0 !important;
+}
+.contactsBox .Price {
+  color: #66bb6a !important;
+}
+.contactsBox .PriceInfo {
+  color: #a0a0c0 !important;
+}
+.contactsBox .credit {
+  background-color: transparent !important;
+}
+.contactsBox .credit iframe {
+  opacity: 0.7 !important;
+}
+.contactsBox .phone {
+  color: #e0e0e0 !important;
+}
+.contactsBox .phone span {
+  color: #a0a0c0 !important;
+}
+.contactsBox .phone a.scrolltoform {
+  color: #64b5f6 !important;
+}
+.contactsBox .BUTTONS div {
+  background-color: #252547 !important;
+  border-color: #3a3a6a !important;
+}
+.contactsBox .BUTTONS span {
+  color: #e0e0e0 !important;
+}
+.contactsBox .SHARE a {
+  background-color: #252547 !important;
+  border-color: #3a3a6a !important;
+}
+.contactsBox .SHARE a:hover {
+  background-color: #2c2c52 !important;
+  border-color: #3a3a6a !important;
+}
+.contactsBox .SHARE div.shareTitle {
+  color: #a0a0c0 !important;
+}
+.contactsBox .shareWrapper {
+  background-color: #1e1e36 !important;
+}
+.contactsBox .priceHistory {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #e0e0e0 !important;
+}
+.contactsBox .priceHistory statistiki {
+  background-color: transparent !important;
+}
+
+/* ---------- 45a. DEALER CONTACT BOX (on detail page) ---------- */
+.dealer2023 {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.dealer2023 .blockTitle {
+  color: #ce93d8 !important;
+}
+.dealer2023 .infoBox {
+  background-color: #1e1e36 !important;
+}
+.dealer2023 .infoBox .phone,
+.dealer2023 .phone {
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 45b. INQUIRY FORM (zapitvane) ---------- */
+.zapitvane {
+  background-color: #1e1e36 !important;
+}
+.zapitvane .blockTitle {
+  color: #ce93d8 !important;
+}
+.zForms {
+  background-color: #1e1e36 !important;
+}
+.zForms label {
+  color: #a0a0c0 !important;
+}
+.zForms input[type="text"],
+.zForms textarea {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.zForms input[type="text"]:focus,
+.zForms textarea:focus {
+  border-color: #5c6bc0 !important;
+}
+.zForms .code {
+  background-color: transparent !important;
+}
+.zForms .agree label {
+  color: #a0a0c0 !important;
+}
+.zForms .button .addButton {
+  background-color: #3949ab !important;
+  color: #ffffff !important;
+}
+.zForms .button .addButton:hover {
+  background-color: #5c6bc0 !important;
+}
+
+/* ---------- 45c. TOP LINKS BAR (detail page) ---------- */
+.ad2023-top-links {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+  color: #a0a0c0 !important;
+}
+.ad2023-top-links .left,
+.ad2023-top-links .right {
+  color: #a0a0c0 !important;
+}
+.ad2023-top-links a,
+.ad2023-top-links span.a {
+  color: #64b5f6 !important;
+}
+
+/* ---------- 45d. BREADCRUMB (trohi) ---------- */
+.trohiWrapper {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+trohi {
+  color: #a0a0c0 !important;
+}
+trohi a {
+  color: #64b5f6 !important;
+}
+trohi arrow {
+  color: #666688 !important;
+}
+trohi adname {
+  color: #e0e0e0 !important;
+}
+
+/* ---------- 45e. PROBLEM FORM / NOTE / RATING ---------- */
+.myNote {
+  background-color: #1e1e36 !important;
+  border-color: #2e2e50 !important;
+}
+.myNote .noteTA {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.myNote .buttons {
+  background-color: transparent !important;
+}
+.myNote .buttons div {
+  color: #64b5f6 !important;
+}
+cbxs label {
+  color: #e0e0e0 !important;
+}
+cbxs label span {
+  color: #e0e0e0 !important;
+}
+.nrAgree {
+  color: #a0a0c0 !important;
+}
+
+/* ---------- 45f. HOSTING / FOLLOW-US / SEO ---------- */
+.hosting {
+  background-color: #16162b !important;
+  color: #a0a0c0 !important;
+}
+.hosting a, .hosting strong {
+  color: #a0a0c0 !important;
+}
+.follow-us {
+  background-color: #16162b !important;
+  color: #a0a0c0 !important;
+}
+.seoBox {
+  background-color: #1e1e36 !important;
+  color: #a0a0c0 !important;
+}
+.seoBox .kategorii {
+  color: #a0a0c0 !important;
+}
+.seoBox .kategorii a {
+  color: #64b5f6 !important;
+}
+.seoBox .kategorii .active {
+  color: #ce93d8 !important;
+}
+.seolinksWrapper {
+  background-color: #1e1e36 !important;
+}
+.seolinksWrapper a {
+  color: #64b5f6 !important;
+  background-color: #252547 !important;
+  border-color: #3a3a6a !important;
+}
+
+/* ---------- 46. CAR EXTRAS ---------- */
+.carExtri {
+  background-color: #1e1e36 !important;
+}
+.carExtri .Title {
+  background-color: #252547 !important;
+  color: #ce93d8 !important;
+}
+.carExtri .items div {
+  color: #e0e0e0 !important;
+}
+.carExtri .items div:nth-child(4n+1),
+.carExtri .items div:nth-child(4n+2) {
+  background-color: #22223e !important;
+}
+
+/* ---------- 47. INLINE COUNT HEADER ---------- */
+div[style*="width:980px"][style*="font-weight:bold"] {
+  color: #e0e0e0 !important;
+}
+div[style*="width:980px"][style*="font-weight:bold"] h1 {
+  color: #ce93d8 !important;
+}
+
+/* ---------- 48. MISC BUTTONS ---------- */
+.addButton, a.addButton, span.addButton {
+  background-color: #3949ab !important;
+  color: #fff !important;
+}
+.addButton:hover, a.addButton:hover {
+  background-color: #5c6bc0 !important;
+}
+.addButton-lite, span.addButton-lite {
+  background-color: #252547 !important;
+  color: #e0e0e0 !important;
+  border-color: #3a3a6a !important;
+}
+.addButton-lite:hover, span.addButton-lite:hover {
+  background-color: #2c2c52 !important;
+}
+
+/* ---------- 49. MOREINFO TITLE BACKGROUND ---------- */
+.moreInfo .Title,
+.carExtri .Title {
+  background: #252547 !important;
+  color: #ce93d8 !important;
+}
+
+/* ---------- 50. EEFFA LIGHT BLUE BACKGROUNDS ---------- */
+/* mobile.bg uses #eef2fa for alternating rows */
+*[style*="#eef2fa"],
+*[style*="#EEF2FA"] {
+  background-color: #22223e !important;
+}
